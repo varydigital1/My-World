@@ -1121,14 +1121,4 @@ const preventDefault = (_0x37fa9a) => _0x37fa9a["preventDefault"]();
 document[_0x207b43(0x1bb)](_0x207b43(0x235), preventDefault, { passive: ![] }), document[_0x207b43(0x1bb)]("gesturestart", preventDefault, { passive: ![] });
 const container = document[_0x207b43(0x224)](_0x207b43(0x2b1));
 container && container[_0x207b43(0x1bb)]("touchmove", preventDefault, { passive: ![] });
-function checkOrientation() {
-    document.body.classList.toggle("portrait", window.innerHeight > window.innerWidth);
-}
-window[_0x207b43(0x1bb)](_0x207b43(0x1eb), checkOrientation),
-    window[_0x207b43(0x1bb)]("resize", checkOrientation),
-    window[_0x207b43(0x1bb)](_0x207b43(0x240), () => {
-        setTimeout(checkOrientation, 0xc8);
-    });
-checkOrientation();
-
 
